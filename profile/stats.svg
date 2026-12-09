@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">larkz-hh's GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 29, Total Commits  (last year) : 1001, Total PRs: 49, Total Issues: 17, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 29, Total Commits  (last year) : 1009, Total PRs: 49, Total Issues: 17, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 108.85068354443302;
+        stroke-dashoffset: 108.41001653371707;
       }
     }
   
